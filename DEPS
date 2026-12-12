@@ -7,7 +7,7 @@ vars = {
 
   'abseil_revision': '1315c900e1ddbb08a23e06eeb9a06450052ccb5e',
   'effcee_revision': '1ceeb9a96e248dd1cc457c88a5f4de5e03519ff8',
-  'glslang_revision': 'd213562e35573012b6348b2d584457c3704ac09b',
+  'glslang_revision': '235879694ac7301d493c65a14fffa07bc4eb8b02',
   'googletest_revision': '1d17ea141d2c11b8917d2c7d029f1c4e2b9769b2',
   're2_revision': '4a8cee3dd3c3d81b6fe8b867811e193d5819df07',
   'spirv_headers_revision': '01e0577914a75a2569c846778c2f93aa8e6feddd',
